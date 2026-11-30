@@ -1,11 +1,15 @@
 I cannot be bothered to keep this fancy so here's all you need to know:
 - I can code
-- I work with creators
+- I work with creators & companies
+- I am employed at a financial institution 
  - Done dev work for:
    - [MakeAWish UK](https://www.make-a-wish.org.uk)
+   - [GOSH Charity](https://www.gosh.org)
    - [MaxGGs](https://twitch.tv/maxggs)
+   - [Jonnaay](https://twitch.tv/jonnaay)
+   - [AverageHarry](https://twitch.tv/averageharry_)
    - [Tubbo](https://twitch.tv/tubbo)
-- Well-known Projects
+- Well-known Open-Source Projects
   - [Dynamic Tier List](https://github.com/Cryptizism/dynamic-tier-list)
   - [Abyss Overlay](https://github.com/Chit132/abyss-overlay)
   - [Chatterdle](https://github.com/Cryptizism/chatterdle)
