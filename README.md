@@ -1,11 +1,14 @@
 I cannot be bothered to keep this fancy so here's all you need to know:
 - I can code
 - I work with creators & companies
-- I am employed at a financial institution 
+- I am employed at a financial institution
+- I can manage and communicate with cross-function teams
+- I write pretty nice documentation and processes
  - Done dev work for:
    - [MakeAWish UK](https://www.make-a-wish.org.uk)
    - [GOSH Charity](https://www.gosh.org)
    - [MaxGGs](https://twitch.tv/maxggs)
+   - [Ashswag](https://www.twitch.tv/ashswag)
    - [Jonnaay](https://twitch.tv/jonnaay)
    - [AverageHarry](https://twitch.tv/averageharry_)
    - [Tubbo](https://twitch.tv/tubbo)
